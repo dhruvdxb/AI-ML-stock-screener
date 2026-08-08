@@ -1,0 +1,15 @@
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+data/trade_log.csv
+data/model.pkl
+.env
+*.env
+secrets.json
+angel_tokens.csv
+build/
+dist/
+*.spec

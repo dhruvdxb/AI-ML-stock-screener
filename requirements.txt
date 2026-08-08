@@ -1,0 +1,10 @@
+PyQt5==5.15.10
+pandas>=2.3.3
+scikit-learn>=1.5.1
+joblib>=1.4.2
+pyinstaller>=6.10.0
+
+# Only needed for the broker you actually use:
+fyers-apiv3==3.1.7      # --broker fyers
+smartapi-python==1.5.5  # --broker angelone
+pyotp==2.9.0             # --broker angelone (TOTP 2FA)
